@@ -85,7 +85,7 @@ function Home() {
 
       {error && <div className="error-message">{error.message}</div>}
 
-      {(isLoading || isGenresLoading )&& <p>Загрузка фильмов...</p>}
+      {(isLoading || isGenresLoading )&& <p>Загрузка фильмов!...</p>}
       <div className="movie-list">
         {uniqueMovies.map(movie =>
           <MovieCard
